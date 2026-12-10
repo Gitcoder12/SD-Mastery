@@ -38,4 +38,4 @@ The runner uses Python's standard library; no third-party packages are required 
 - test — run correctness and failure-injection tests.
 - check — run configured formatting and static checks.
 
-See COMMANDS.md for the command contract. This repository currently contains the catalogue and lab plan; do not claim executable commands until launchers and tests have been added.
+See COMMANDS.md for the command contract. Starter labs and command launchers are executable; the remaining catalogue is a staged implementation roadmap.
