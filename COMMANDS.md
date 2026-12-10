@@ -10,4 +10,4 @@
 
 Never silently guess a lab. If none is selected, show a short list. Unsupported commands must explain why.
 
-Status: this repo currently contains a catalogue and lab plan. The command contract is documented; executable launchers and lab implementations are not yet present. Do not report these commands as implemented until they exist and pass tests.
+Status: the command launcher and starter lab are implemented. The catalogue is broader than the current code coverage; only the listed starter algorithms are implemented so far.
