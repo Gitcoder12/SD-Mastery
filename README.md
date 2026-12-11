@@ -16,6 +16,10 @@ An implementation-first map of the algorithms and engineering patterns behind re
 - Infrastructure: schedulers, load balancing, service discovery, CDN, observability.
 - AI systems: GPU scheduling, inference routing, batching, KV-cache management, parallelism, edge-cloud.
 
+## Worked examples
+
+Start with [examples/README.md](examples/README.md) for multiple scenarios, production applications, failure modes, alternative techniques, and a keep/upgrade/replace verdict for each implemented system algorithm.
+
 ## Quality rules
 For distributed algorithms document assumptions, safety, liveness, consistency, and trade-offs. Test normal operation and injected failures. Label methods Established, Production technique, Research/experimental, or Theory. A simulator does not prove production safety.
 
